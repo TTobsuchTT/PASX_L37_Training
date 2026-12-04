@@ -1,0 +1,11 @@
+{
+  "name": "PAS-X L37 Trainingssimulation",
+  "short_name": "PAS-X L37 Training",
+  "description": "Offline Trainingssimulation fuer den PAS-X Ablauf an Linie 37",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4b5056",
+  "lang": "de-DE",
+  "orientation": "landscape"
+}
